@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk",
+  "description": "Magnetoencephalography (MEG) recordings from 43 adults (suicide-risk, depressed clinical control, and healthy volunteer groups) performing a suicide dot-probe task with life-related, death-related, and neutral words. The dataset supports investigation of whether suicide risk is associated with altered selective attention to mortality-related information and with changes in cortical dynamics underlying sensory processing and attentional control. Clinician-rated depression, anxiety, and suicidal ideation scales are provided, along with T1-weighted MRI for a subset of participants.",
+  "methods_description": "MEG was recorded with a 275-channel CTF axial gradiometer system in a magnetically shielded room at 1200 Hz (0-300 Hz bandwidth) with third-order synthetic gradient balancing. Participants performed a modified dot-probe task of 336 trials (death, life, neutral word pairs with congruent/incongruent probes), responding by button box. T1-weighted MRI was acquired on a 3 T GE Signa scanner for 23 subjects and coregistered to MEG using fiducial coils.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,6 +12,33 @@
     "Carlos Zarate": {},
     "Elizabeth Ballard": {}
   },
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "Suicide",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013405"
+    },
+    {
+      "term": "Attentional bias"
+    },
+    {
+      "term": "dot-probe task"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "death-related stimuli"
+    },
+    {
+      "term": "depression"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008894.v1.0.0",
@@ -34,18 +63,18 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institutes of Health (Intramural Research Program)",
+      "funder_name": "National Institutes of Health (NIH) Intramural Research Program",
       "award_number": "ZIAMH002927"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Structural MRI Dataset",
   "modalities": [
     "anat",
     "meg"
   ],
-  "resource_type_specific": "Structural MRI Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "49.01 GB (264 files)"
   ],
   "formats": [
     ".cfg",
@@ -61,37 +90,6 @@
     ".mrk",
     ".res4",
     ".tsv"
-  ],
-  "description": "Magnetoencephalography (MEG) recordings from 43 adults (suicide risk, clinical control, and healthy volunteer groups) performing a suicide dot-probe task with life-related, death-related, and neutral words. The dataset was collected to examine whether suicide risk is associated with altered selective attention to mortality-related information and with changes in the cortical dynamics supporting sensory processing and attentional control. It includes native CTF MEG data, task events, clinical rating scales, and T1-weighted MRI for a subset of participants.",
-  "methods_description": "MEG was recorded with a 275-channel CTF axial gradiometer system in a magnetically shielded room at 1200 Hz (0-300 Hz bandwidth) with third-order synthetic balancing. Participants performed a modified dot-probe task with congruent and incongruent death, life, and neutral word pairs (336 trials per run), responding with a button box. T1-weighted MRI was acquired on a 3 T GE Signa scanner for 23 participants and coregistered to MEG using fiducial coils.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Suicide",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013405"
-    },
-    {
-      "term": "attentional bias"
-    },
-    {
-      "term": "dot-probe task"
-    },
-    {
-      "term": "Suicidal Ideation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D059020"
-    },
-    {
-      "term": "depression"
-    }
   ],
   "source_hash": "1c1f8fc3b4f6cc69c36890ea863aad4c668ef944cdc066f627dc9bbc526c5cfb"
 }
