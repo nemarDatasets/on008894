@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Attentional bias to death-related stimuli: Modeling cortical dynamics underlying suicide risk",
-  "description": "Magnetoencephalography (MEG) recordings from 43 adults (suicide-risk, depressed clinical control, and healthy volunteer groups) performing a suicide dot-probe task with life-related, death-related, and neutral words. The dataset supports investigation of whether suicide risk is associated with altered selective attention to mortality-related information and with changes in cortical dynamics underlying sensory processing and attentional control. Clinician-rated depression, anxiety, and suicidal ideation scales are provided, along with T1-weighted MRI for a subset of participants.",
-  "methods_description": "MEG was recorded with a 275-channel CTF axial gradiometer system in a magnetically shielded room at 1200 Hz (0-300 Hz bandwidth) with third-order synthetic gradient balancing. Participants performed a modified dot-probe task of 336 trials (death, life, neutral word pairs with congruent/incongruent probes), responding by button box. T1-weighted MRI was acquired on a 3 T GE Signa scanner for 23 subjects and coregistered to MEG using fiducial coils.",
+  "description": "This dataset contains magnetoencephalography (MEG) recordings from 43 adults (suicide risk, clinical control, and healthy volunteer groups) performing a dot-probe task with life-related, death-related, and neutral words. It was collected to examine whether suicide risk is associated with altered selective attention to mortality-related information and with changes in the cortical dynamics underlying sensory processing and attentional control. Clinician-rated depression, anxiety, and suicidal ideation measures and T1-weighted MRI for a subset of participants are included.",
+  "methods_description": "MEG was recorded with a 275-channel CTF axial gradiometer system in a magnetically shielded room at 1200 Hz (0-300 Hz bandwidth) with synthetic third-order balancing. Participants completed a modified dot-probe task (336 trials) with death-related, life-related, and neutral word pairs, responding to probe location via button box. T1-weighted MRI was acquired on a 3 T GE Signa scanner and coregistered to MEG using fiducial coils.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -19,21 +19,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "Suicide",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013405"
-    },
-    {
-      "term": "Attentional bias"
-    },
-    {
-      "term": "dot-probe task"
-    },
-    {
       "term": "MEG"
     },
     {
-      "term": "death-related stimuli"
+      "term": "suicide risk"
+    },
+    {
+      "term": "attentional bias"
+    },
+    {
+      "term": "dot-probe task"
     },
     {
       "term": "depression"
@@ -63,7 +58,7 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institutes of Health (NIH) Intramural Research Program",
+      "funder_name": "National Institutes of Health (Intramural Research Program)",
       "award_number": "ZIAMH002927"
     }
   ],
@@ -89,7 +84,8 @@
     ".meg4",
     ".mrk",
     ".res4",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1c1f8fc3b4f6cc69c36890ea863aad4c668ef944cdc066f627dc9bbc526c5cfb"
+  "source_hash": "3507793b15275539003f3e43711be6e7902ba1f500ba403764e773d024c6d0fa"
 }
