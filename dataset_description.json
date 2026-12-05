@@ -31,12 +31,13 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.pscychresns.2026.112205"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008894.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on008894",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008894.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds008894/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
